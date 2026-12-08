@@ -1,0 +1,112 @@
+=== DIMENSION n=8 ===
+$ ./verify_vop_primes 2plane 8 23 50 4 6 11 13 17 19 23 29
+2P p=11 orbs=1 raw=5 nodes=42 max_k=4 bnb=0.00011264s lift=0.0173244s PROVED [k=1:54/3 k=2:368/12 k=3:224/48 k=4:128/192]
+2P p=13 orbs=3 raw=11 nodes=90 max_k=4 bnb=0.000620741s lift=0.0299013s PROVED [k=1:36/3 k=2:116/12 k=3:80/48 k=4:128/192]
+2P p=17 orbs=5 raw=21 nodes=296 max_k=3 bnb=0.00135904s lift=0.00480548s PROVED [k=1:33/3 k=2:32/12 k=3:32/48]
+2P p=19 orbs=3 raw=22 nodes=423 max_k=3 bnb=0.000158381s lift=0.00059118s PROVED [k=1:3/3 k=2:6/12]
+2P p=23 orbs=7 raw=52 nodes=1124 max_k=3 bnb=0.00021721s lift=0.00200757s PROVED [k=1:2/3]
+2P p=29 orbs=11 raw=77 nodes=3417 max_k=2 bnb=0.00069064s lift=0.00036219s PROVED [k=1:2/3]
+2P_SUMMARY n=8 T=23/50 g_min=4 wall=0.0326523s status=ALL_PROVED
+$ ./verify_vop_primes 1d 8 7999983 17000000 2 120000 1,2,3,4,5,7,9,11 5 7 11 13 17 19 23 29 31 37 41
+1D p=5 orbs=0 raw=0 nodes=4 l=1 lp=5 v0=0 other=0 bnb=6.509e-06s lift=1.4e-07s PROVED
+1D p=7 orbs=0 raw=0 nodes=8 l=1 lp=7 v0=0 other=0 bnb=3.1e-06s lift=6.9e-08s PROVED
+1D p=11 orbs=0 raw=0 nodes=35 l=1 lp=11 v0=0 other=0 bnb=4.38e-06s lift=4.9e-08s PROVED
+1D p=13 orbs=1 raw=6 nodes=84 l=32 lp=416 v0=64 other=0 bnb=0.00758029s lift=0.00634311s PROVED
+1D p=17 orbs=4 raw=14 nodes=280 l=32 lp=544 v0=128 other=0 bnb=0.0100912s lift=0.0117126s PROVED
+1D p=19 orbs=2 raw=15 nodes=393 l=32 lp=608 v0=16 other=0 bnb=0.000223769s lift=0.0116561s PROVED
+1D p=23 orbs=4 raw=29 nodes=952 l=16 lp=368 v0=8 other=0 bnb=0.000273769s lift=0.0097316s PROVED
+1D p=29 orbs=5 raw=31 nodes=3001 l=16 lp=464 v0=8 other=0 bnb=0.00065635s lift=0.0104801s PROVED
+1D p=31 orbs=4 raw=31 nodes=3929 l=16 lp=496 v0=8 other=0 bnb=0.00269853s lift=0.00867055s PROVED
+1D p=37 orbs=4 raw=28 nodes=9707 l=16 lp=592 v0=8 other=0 bnb=0.00330946s lift=0.00448534s PROVED
+1D p=41 orbs=8 raw=50 nodes=16256 l=16 lp=656 v0=8 other=0 bnb=0.00567626s lift=0.00952538s PROVED
+1D_SUMMARY n=8 T=7999983/17000000 g_min=2 cs_thr_sq=120000 wall=0.0263321s status=ALL_PROVED
+=== DIMENSION n=9 ===
+$ ./verify_vop_primes 2plane 9 53 100 4 6 13 17 19 23 29 31 37 41
+2P p=13 orbs=2 raw=8 nodes=112 max_k=6 bnb=8.473e-05s lift=0.296068s PROVED [k=1:73/3 k=2:608/12 k=3:1432/48 k=4:1232/192 k=5:1536/768 k=6:1536/3072]
+2P p=17 orbs=3 raw=20 nodes=419 max_k=6 bnb=0.00017834s lift=0.14268s PROVED [k=1:20/3 k=2:68/12 k=3:96/48 k=4:176/192]
+2P p=19 orbs=7 raw=39 nodes=703 max_k=4 bnb=0.00019809s lift=0.0536243s PROVED [k=1:34/3 k=2:104/12 k=3:96/48 k=4:160/192]
+2P p=23 orbs=10 raw=76 nodes=1864 max_k=4 bnb=0.00048925s lift=0.0297987s PROVED [k=1:13/3 k=2:12/12 k=3:40/48]
+2P p=29 orbs=30 raw=249 nodes=6832 max_k=5 bnb=0.00647509s lift=0.053424s PROVED [k=1:5/3 k=2:10/12]
+2P p=31 orbs=38 raw=310 nodes=9694 max_k=4 bnb=0.00286764s lift=0.0283363s PROVED [k=1:5/3 k=2:10/12]
+2P p=37 orbs=47 raw=391 nodes=26895 max_k=4 bnb=0.0110613s lift=0.0326118s PROVED [k=1:2/3]
+2P p=41 orbs=63 raw=545 nodes=47735 max_k=4 bnb=0.020886s lift=0.0347346s PROVED [k=1:2/3]
+2P_SUMMARY n=9 T=53/100 g_min=4 wall=0.296573s status=ALL_PROVED
+$ ./verify_vop_primes 1d 9 54349901 99000000 2 500000 2,3,5,7,8,11,13,15,18 5 7 11 13 17 19 23 29 31 37 41 43 47
+1D p=5 orbs=0 raw=0 nodes=4 l=1 lp=5 v0=0 other=0 bnb=7.46e-06s lift=1e-07s PROVED
+1D p=7 orbs=0 raw=0 nodes=7 l=1 lp=7 v0=0 other=0 bnb=4.491e-06s lift=6.9e-08s PROVED
+1D p=11 orbs=0 raw=0 nodes=42 l=1 lp=11 v0=0 other=0 bnb=5.611e-06s lift=4.9e-08s PROVED
+1D p=13 orbs=1 raw=2 nodes=93 l=64 lp=832 v0=0 other=0 bnb=8.772e-05s lift=0.00589383s PROVED
+1D p=17 orbs=1 raw=8 nodes=333 l=64 lp=1088 v0=64 other=0 bnb=0.000125499s lift=0.00535684s PROVED
+1D p=19 orbs=4 raw=19 nodes=553 l=64 lp=1216 v0=64 other=0 bnb=0.00016293s lift=0.0179781s PROVED
+1D p=23 orbs=2 raw=15 nodes=1491 l=32 lp=736 v0=64 other=0 bnb=0.0007389s lift=0.0104402s PROVED
+1D p=29 orbs=9 raw=78 nodes=5068 l=32 lp=928 v0=32 other=0 bnb=0.00126362s lift=0.00972985s PROVED
+1D p=31 orbs=6 raw=44 nodes=7287 l=32 lp=992 v0=32 other=0 bnb=0.0019923s lift=0.00545904s PROVED
+1D p=37 orbs=6 raw=44 nodes=19693 l=32 lp=1184 v0=16 other=0 bnb=0.00496824s lift=0.0150029s PROVED
+1D p=41 orbs=7 raw=63 nodes=34270 l=32 lp=1312 v0=16 other=0 bnb=0.00977358s lift=0.00831257s PROVED
+1D p=43 orbs=9 raw=75 nodes=45320 l=32 lp=1376 v0=16 other=0 bnb=0.0150633s lift=0.00525923s PROVED
+1D p=47 orbs=5 raw=43 nodes=74515 l=16 lp=752 v0=8 other=0 bnb=0.0212397s lift=0.00158105s PROVED
+1D_SUMMARY n=9 T=54349901/99000000 g_min=2 cs_thr_sq=500000 wall=0.029213s status=ALL_PROVED
+=== DIMENSION n=10 ===
+$ ./verify_vop_primes 2plane 10 3 5 4 6 19 23 29 31 37 41 43 47 53
+2P p=19 orbs=10 raw=72 nodes=1029 max_k=6 bnb=0.0003102s lift=0.742878s PROVED [k=1:83/3 k=2:384/12 k=3:512/48 k=4:640/192 k=5:512/768]
+2P p=23 orbs=18 raw=149 nodes=3209 max_k=6 bnb=0.00135485s lift=0.749598s PROVED [k=1:19/3 k=2:38/12 k=3:76/48 k=4:160/192]
+2P p=29 orbs=37 raw=317 nodes=12611 max_k=5 bnb=0.0030616s lift=0.445375s PROVED [k=1:7/3 k=2:18/12 k=3:44/48]
+2P p=31 orbs=57 raw=517 nodes=18934 max_k=5 bnb=0.0106988s lift=0.211028s PROVED [k=1:7/3 k=2:18/12 k=3:44/48]
+2P p=37 orbs=94 raw=860 nodes=58642 max_k=6 bnb=0.0277717s lift=0.461412s PROVED [k=1:5/3 k=2:14/12 k=3:44/48]
+2P p=41 orbs=134 raw=1261 nodes=111474 max_k=5 bnb=0.030715s lift=0.125925s PROVED [k=1:3/3 k=2:10/12]
+2P p=43 orbs=136 raw=1306 nodes=152543 max_k=5 bnb=0.0853503s lift=0.190081s PROVED [k=1:5/3 k=2:18/12 k=3:44/48]
+2P p=47 orbs=158 raw=1511 nodes=272208 max_k=5 bnb=0.0888714s lift=0.182443s PROVED [k=1:5/3 k=2:22/12 k=3:44/48]
+2P p=53 orbs=189 raw=1811 nodes=594082 max_k=4 bnb=0.201783s lift=0.125826s PROVED [k=1:5/3 k=2:10/12]
+2P_SUMMARY n=10 T=3/5 g_min=4 wall=0.751921s status=ALL_PROVED
+$ ./verify_vop_primes 1d 10 6999989 11000000 2 480000 1,1,2,3,4,5,6,7,8,9 5 7 13 17 19 23 29 31 37 41 43 47 53 59
+1D p=5 orbs=0 raw=0 nodes=4 l=1 lp=5 v0=0 other=0 bnb=0.00015149s lift=3.8e-07s PROVED
+1D p=7 orbs=0 raw=0 nodes=6 l=1 lp=7 v0=0 other=0 bnb=5.95e-06s lift=1e-07s PROVED
+1D p=13 orbs=1 raw=3 nodes=96 l=64 lp=832 v0=512 other=0 bnb=0.00013118s lift=0.051413s PROVED
+1D p=17 orbs=1 raw=8 nodes=404 l=64 lp=1088 v0=64 other=0 bnb=0.00021681s lift=0.0102794s PROVED
+1D p=19 orbs=1 raw=9 nodes=732 l=64 lp=1216 v0=32 other=0 bnb=0.00037646s lift=0.00968246s PROVED
+1D p=23 orbs=2 raw=18 nodes=2006 l=32 lp=736 v0=16 other=0 bnb=0.0006367s lift=0.00537182s PROVED
+1D p=29 orbs=5 raw=31 nodes=7389 l=32 lp=928 v0=16 other=0 bnb=0.001846s lift=0.0118883s PROVED
+1D p=31 orbs=2 raw=19 nodes=11144 l=32 lp=992 v0=16 other=0 bnb=0.00289648s lift=0.0103138s PROVED
+1D p=37 orbs=2 raw=19 nodes=32206 l=32 lp=1184 v0=16 other=0 bnb=0.0103932s lift=0.0057506s PROVED
+1D p=41 orbs=3 raw=21 nodes=61883 l=32 lp=1312 v0=16 other=0 bnb=0.0216287s lift=0.00780169s PROVED
+1D p=43 orbs=7 raw=68 nodes=82052 l=32 lp=1376 v0=16 other=0 bnb=0.0286828s lift=0.013588s PROVED
+1D p=47 orbs=1 raw=9 nodes=142765 l=16 lp=752 v0=8 other=0 bnb=0.05039s lift=0.00279216s PROVED
+1D p=53 orbs=1 raw=9 nodes=306995 l=16 lp=848 v0=8 other=0 bnb=0.0980626s lift=0.00243222s PROVED
+1D p=59 orbs=2 raw=19 nodes=596089 l=16 lp=944 v0=8 other=0 bnb=0.196062s lift=0.0039805s PROVED
+1D_SUMMARY n=10 T=6999989/11000000 g_min=2 cs_thr_sq=480000 wall=0.214593s status=ALL_PROVED
+=== DIMENSION n=11 ===
+$ ./verify_vop_primes 2plane 11 17 25 4 6 13 17 19 23 29 31 37 41 43 47 53 59
+2P p=13 orbs=0 raw=0 nodes=151 max_k=0 bnb=4.552e-05s lift=4e-08s PROVED
+2P p=17 orbs=2 raw=16 nodes=759 max_k=5 bnb=0.00266327s lift=0.341539s PROVED [k=1:152/3 k=2:720/12 k=3:304/48 k=4:352/192 k=5:704/768]
+2P p=19 orbs=4 raw=34 nodes=1341 max_k=4 bnb=0.00045495s lift=0.149548s PROVED [k=1:69/3 k=2:88/12 k=3:40/48]
+2P p=23 orbs=12 raw=99 nodes=4507 max_k=4 bnb=0.00204204s lift=0.210519s PROVED [k=1:33/3 k=2:44/12 k=3:88/48 k=4:176/192]
+2P p=29 orbs=36 raw=346 nodes=20064 max_k=3 bnb=0.0054125s lift=0.120685s PROVED [k=1:11/3 k=2:8/12]
+2P p=31 orbs=51 raw=508 nodes=31058 max_k=3 bnb=0.00884107s lift=0.0832951s PROVED [k=1:26/3 k=2:8/12]
+2P p=37 orbs=81 raw=844 nodes=103923 max_k=3 bnb=0.0321359s lift=0.0403086s PROVED [k=1:2/3]
+2P p=41 orbs=101 raw=1063 nodes=211509 max_k=2 bnb=0.0619392s lift=0.0332543s PROVED [k=1:2/3]
+2P p=43 orbs=106 raw=1124 nodes=298319 max_k=2 bnb=0.085865s lift=0.0217383s PROVED [k=1:2/3]
+2P p=47 orbs=131 raw=1410 nodes=559331 max_k=2 bnb=0.167793s lift=0.0273635s PROVED [k=1:2/3]
+2P p=53 orbs=151 raw=1622 nodes=1317858 max_k=2 bnb=0.355588s lift=0.0176467s PROVED [k=1:2/3]
+2P p=59 orbs=159 raw=1723 nodes=2830699 max_k=2 bnb=0.822319s lift=0.017782s PROVED [k=1:2/3]
+2P_SUMMARY n=11 T=17/25 g_min=4 wall=0.936465s status=ALL_PROVED
+$ ./verify_vop_primes 1d 11 82999881 119000000 4 5400000 1,3,4,5,6,7,10,11,13,16,17 5 7 11 13 17 23 29 31 37 41 43 47 53 59 61 67 71 73
+1D p=5 orbs=0 raw=0 nodes=4 l=1 lp=5 v0=0 other=0 bnb=8.42e-06s lift=2.2e-07s PROVED
+1D p=7 orbs=0 raw=0 nodes=7 l=1 lp=7 v0=0 other=0 bnb=4.72e-06s lift=7e-08s PROVED
+1D p=11 orbs=0 raw=0 nodes=52 l=1 lp=11 v0=0 other=0 bnb=6.75e-06s lift=1.8e-07s PROVED
+1D p=13 orbs=0 raw=0 nodes=136 l=1 lp=13 v0=0 other=0 bnb=2.983e-05s lift=7e-08s PROVED
+1D p=17 orbs=1 raw=8 nodes=624 l=256 lp=4352 v0=0 other=0 bnb=0.0024738s lift=0.0183177s PROVED
+1D p=23 orbs=5 raw=38 nodes=3626 l=128 lp=2944 v0=512 other=0 bnb=0.00085267s lift=0.224961s PROVED
+1D p=29 orbs=10 raw=102 nodes=15843 l=128 lp=3712 v0=128 other=0 bnb=0.00553446s lift=0.110023s PROVED
+1D p=31 orbs=9 raw=93 nodes=24074 l=128 lp=3968 v0=64 other=0 bnb=0.00791917s lift=0.0903724s PROVED
+1D p=37 orbs=19 raw=203 nodes=78379 l=64 lp=2368 v0=32 other=0 bnb=0.0225154s lift=0.0344091s PROVED
+1D p=41 orbs=22 raw=239 nodes=160801 l=64 lp=2624 v0=32 other=0 bnb=0.0508986s lift=0.0341637s PROVED
+1D p=43 orbs=21 raw=227 nodes=222279 l=64 lp=2752 v0=32 other=0 bnb=0.0726262s lift=0.0707714s PROVED
+1D p=47 orbs=20 raw=218 nodes=414398 l=64 lp=3008 v0=32 other=0 bnb=0.150621s lift=0.024635s PROVED
+1D p=53 orbs=12 raw=130 nodes=954587 l=64 lp=3392 v0=32 other=0 bnb=0.352845s lift=0.0264774s PROVED
+1D p=59 orbs=19 raw=208 nodes=2041133 l=64 lp=3776 v0=32 other=0 bnb=0.863604s lift=0.0398861s PROVED
+1D p=61 orbs=10 raw=110 nodes=2578856 l=64 lp=3904 v0=32 other=0 bnb=0.885088s lift=0.0428993s PROVED
+1D p=67 orbs=8 raw=88 nodes=5017879 l=64 lp=4288 v0=32 other=0 bnb=1.76109s lift=0.0623329s PROVED
+1D p=71 orbs=8 raw=88 nodes=7669244 l=64 lp=4544 v0=32 other=0 bnb=3.02746s lift=0.0523052s PROVED
+1D p=73 orbs=4 raw=44 nodes=9376365 l=32 lp=2336 v0=16 other=0 bnb=3.73023s lift=0.00805853s PROVED
+1D_SUMMARY n=11 T=82999881/119000000 g_min=4 cs_thr_sq=5400000 wall=3.88474s status=ALL_PROVED
+ALL DIMENSIONS n=8,9,10,11 (BOTH 2-PLANE AND 1D UNIQUENESS) PROVED IN 6.234s TOTAL!

@@ -1,0 +1,77 @@
+# Consolidated n = 16 Euclidean sphere view-obstruction prime-lifting log (Route B)
+# Binary: verify_vop_primes_v6.cpp compiled with g++ -O3 -march=native -std=c++20 -pthread -DUSE_MSPLIT=0 -DFORCE_U128=0
+# v^(16) = (1,2,3,4,5,6,7,8,9,10,11,13,15,17,19,23), Delta_16 = 1007/924, T_16' = 251749769/231000000
+# 3P: b_3 = 211/200 (1055/1000), g_min = 4, max_k = 4, 18 primes 41..113
+3P p=41 orbs=1063 raw=3677 nodes=672311 max_k=3 bnb=0.0817734s lift=49.6117s PROVED [k=1:62/7 k=2:52/56]
+3P p=43 orbs=1244 raw=4725 nodes=1051664 max_k=3 bnb=0.123355s lift=36.9192s PROVED [k=1:64/7 k=2:48/56]
+3P p=47 orbs=2045 raw=7689 nodes=2414051 max_k=3 bnb=0.136226s lift=25.4399s PROVED [k=1:6/7]
+3P p=53 orbs=3741 raw=14465 nodes=7540558 max_k=3 bnb=0.402078s lift=16.2628s PROVED [k=1:22/7 k=2:50/56]
+3P p=59 orbs=5036 raw=19172 nodes=21395159 max_k=3 bnb=1.07812s lift=10.5301s PROVED [k=1:6/7]
+3P p=61 orbs=5688 raw=21534 nodes=29320411 max_k=3 bnb=1.94851s lift=10.2856s PROVED [k=1:6/7]
+3P p=67 orbs=6983 raw=25684 nodes=75126113 max_k=3 bnb=3.67831s lift=9.32698s PROVED [k=1:6/7]
+3P p=71 orbs=6964 raw=24530 nodes=129850205 max_k=3 bnb=5.99996s lift=9.08436s PROVED [k=1:109/7 k=2:50/56]
+3P p=73 orbs=6991 raw=24021 nodes=175746506 max_k=3 bnb=5.23815s lift=8.62718s PROVED [k=1:121/7 k=2:50/56]
+3P p=79 orbs=6968 raw=22794 nodes=386792313 max_k=3 bnb=11.7255s lift=9.04813s PROVED [k=1:145/7 k=2:50/56]
+3P p=83 orbs=6819 raw=21456 nodes=639767839 max_k=3 bnb=20.1056s lift=8.83746s PROVED [k=1:6/7]
+3P p=89 orbs=5591 raw=16555 nodes=1314788329 max_k=3 bnb=45.2571s lift=6.97627s PROVED [k=1:97/7 k=2:50/56]
+3P p=97 orbs=4179 raw=11681 nodes=3181878719 max_k=3 bnb=107.919s lift=5.88896s PROVED [k=1:97/7 k=2:50/56]
+3P p=101 orbs=3529 raw=9364 nodes=4812725641 max_k=3 bnb=192.653s lift=5.11428s PROVED [k=1:5/7]
+3P p=103 orbs=3260 raw=8607 nodes=5928415227 max_k=3 bnb=207.296s lift=5.54987s PROVED [k=1:73/7 k=2:50/56]
+3P p=107 orbs=2663 raw=6820 nodes=8804152969 max_k=3 bnb=310.977s lift=4.37877s PROVED [k=1:73/7 k=2:50/56]
+3P p=109 orbs=2446 raw=6110 nodes=10654579230 max_k=3 bnb=383.443s lift=4.53011s PROVED [k=1:5/7]
+3P p=113 orbs=2050 raw=5085 nodes=15376992250 max_k=3 bnb=589.828s lift=4.96492s PROVED [k=1:73/7 k=2:50/56]
+# 2P: b_2 = 539/500 (1078/1000), g_min = 2, max_k = 5, 23 primes 31..137
+2P p=31 orbs=32 raw=252 nodes=55106 max_k=5 bnb=0.00597088s lift=4.76448s PROVED [k=1:74/3 k=2:16/12 k=3:32/48]
+2P p=37 orbs=91 raw=271 nodes=208237 max_k=4 bnb=0.0241664s lift=2.10243s PROVED [k=1:2/3]
+2P p=41 orbs=130 raw=449 nodes=523445 max_k=2 bnb=0.054045s lift=1.23965s PROVED [k=1:2/3]
+2P p=43 orbs=144 raw=593 nodes=842573 max_k=2 bnb=0.0861273s lift=0.455089s PROVED [k=1:2/3]
+2P p=47 orbs=188 raw=749 nodes=1941328 max_k=2 bnb=0.151157s lift=0.464776s PROVED [k=1:2/3]
+2P p=53 orbs=288 raw=1124 nodes=5814808 max_k=2 bnb=0.27471s lift=0.968175s PROVED [k=1:2/3]
+2P p=59 orbs=362 raw=1376 nodes=16394654 max_k=2 bnb=1.19054s lift=0.583942s PROVED [k=1:1/3]
+2P p=61 orbs=378 raw=1426 nodes=22764692 max_k=2 bnb=1.15819s lift=0.606759s PROVED [k=1:2/3]
+2P p=67 orbs=326 raw=1187 nodes=57273484 max_k=2 bnb=4.32733s lift=0.507441s PROVED [k=1:2/3]
+2P p=71 orbs=273 raw=977 nodes=99628161 max_k=1 bnb=6.72651s lift=0.363801s PROVED [k=1:1/3]
+2P p=73 orbs=242 raw=818 nodes=135255231 max_k=2 bnb=4.50487s lift=0.307804s PROVED [k=1:1/3]
+2P p=79 orbs=208 raw=656 nodes=293327564 max_k=1 bnb=10.317s lift=0.279672s PROVED [k=1:1/3]
+2P p=83 orbs=153 raw=467 nodes=482603179 max_k=1 bnb=17.3467s lift=0.214974s PROVED [k=1:1/3]
+2P p=89 orbs=92 raw=280 nodes=971226674 max_k=1 bnb=36.7508s lift=0.126188s PROVED [k=1:1/3]
+2P p=97 orbs=53 raw=134 nodes=2340205182 max_k=1 bnb=111.382s lift=0.0722255s PROVED [k=1:1/3]
+2P p=101 orbs=44 raw=123 nodes=3527397199 max_k=1 bnb=123.873s lift=0.0587673s PROVED [k=1:1/3]
+2P p=103 orbs=38 raw=95 nodes=4385118148 max_k=1 bnb=158.651s lift=0.0543939s PROVED [k=1:1/3]
+2P p=107 orbs=30 raw=79 nodes=6461778172 max_k=1 bnb=239.124s lift=0.0411572s PROVED [k=1:1/3]
+2P p=109 orbs=31 raw=70 nodes=7769098818 max_k=1 bnb=333.7s lift=0.0411315s PROVED [k=1:1/3]
+2P p=113 orbs=22 raw=51 nodes=11396776788 max_k=2 bnb=450.751s lift=0.0806722s PROVED [k=1:1/3]
+2P p=127 orbs=8 raw=21 nodes=37846869853 max_k=1 bnb=1704.75s lift=0.0552494s PROVED [k=1:1/3]
+2P p=131 orbs=7 raw=17 nodes=52330041560 max_k=1 bnb=2390.37s lift=0.0542689s PROVED [k=1:1/3]
+2P p=137 orbs=7 raw=16 nodes=83808707641 max_k=1 bnb=4081.13s lift=0.0473066s PROVED [k=1:1/3]
+# 1D: T_16' = 251749769/231000000, g_min = 2, cs_thr_sq = 2260000000, 30 primes 13..149
+1D p=13 orbs=0 raw=0 nodes=161 l=1 lp=13 v0=0 other=0 bnb=0.000320071s lift=2.09e-07s PROVED
+1D p=17 orbs=2 raw=9 nodes=842 l=4096 lp=69632 v0=0 other=0 bnb=0.000129261s lift=80.9639s PROVED
+1D p=19 orbs=0 raw=0 nodes=896 l=1 lp=19 v0=0 other=0 bnb=8.623e-05s lift=3.4e-07s PROVED
+1D p=23 orbs=0 raw=0 nodes=3484 l=1 lp=23 v0=0 other=0 bnb=0.00024073s lift=6e-08s PROVED
+1D p=29 orbs=13 raw=87 nodes=21907 l=2048 lp=59392 v0=4096 other=0 bnb=0.00200474s lift=11.3125s PROVED
+1D p=31 orbs=18 raw=166 nodes=49292 l=2048 lp=63488 v0=2048 other=0 bnb=0.00446005s lift=6.05944s PROVED
+1D p=37 orbs=37 raw=115 nodes=184094 l=2048 lp=75776 v0=1024 other=0 bnb=0.0172326s lift=4.34815s PROVED
+1D p=41 orbs=56 raw=199 nodes=469596 l=2048 lp=83968 v0=1024 other=0 bnb=0.0472406s lift=13.566s PROVED
+1D p=43 orbs=55 raw=227 nodes=746411 l=2048 lp=88064 v0=1024 other=0 bnb=0.0741922s lift=14.2342s PROVED
+1D p=47 orbs=61 raw=248 nodes=1687270 l=1024 lp=48128 v0=512 other=0 bnb=0.0801453s lift=6.97056s PROVED
+1D p=53 orbs=74 raw=271 nodes=5119354 l=1024 lp=54272 v0=512 other=0 bnb=0.395419s lift=7.82998s PROVED
+1D p=59 orbs=84 raw=319 nodes=14428798 l=1024 lp=60416 v0=512 other=0 bnb=0.743264s lift=8.68016s PROVED
+1D p=61 orbs=64 raw=246 nodes=20144271 l=1024 lp=62464 v0=512 other=0 bnb=0.927881s lift=8.92967s PROVED
+1D p=67 orbs=32 raw=120 nodes=49700144 l=1024 lp=68608 v0=512 other=0 bnb=3.41409s lift=9.60597s PROVED
+1D p=71 orbs=41 raw=140 nodes=87576616 l=1024 lp=72704 v0=512 other=0 bnb=4.08745s lift=10.4804s PROVED
+1D p=73 orbs=31 raw=106 nodes=116280139 l=1024 lp=74752 v0=512 other=0 bnb=3.85759s lift=10.9155s PROVED
+1D p=79 orbs=25 raw=71 nodes=257614426 l=1024 lp=80896 v0=512 other=0 bnb=8.10036s lift=11.7468s PROVED
+1D p=83 orbs=9 raw=27 nodes=424549982 l=1024 lp=84992 v0=512 other=0 bnb=15.1263s lift=11.9697s PROVED
+1D p=89 orbs=13 raw=37 nodes=831772001 l=1024 lp=91136 v0=512 other=0 bnb=28.7191s lift=18.2431s PROVED
+1D p=97 orbs=8 raw=16 nodes=1973186067 l=512 lp=49664 v0=256 other=0 bnb=85.2078s lift=6.55334s PROVED
+1D p=101 orbs=4 raw=15 nodes=3015714469 l=512 lp=51712 v0=256 other=0 bnb=106.469s lift=7.00222s PROVED
+1D p=103 orbs=4 raw=10 nodes=3707074680 l=512 lp=52736 v0=256 other=0 bnb=134.459s lift=7.02578s PROVED
+1D p=107 orbs=1 raw=3 nodes=5431288038 l=512 lp=54784 v0=256 other=0 bnb=197.93s lift=7.31493s PROVED
+1D p=109 orbs=4 raw=11 nodes=6670790280 l=512 lp=55808 v0=256 other=0 bnb=249.843s lift=7.46501s PROVED
+1D p=113 orbs=2 raw=5 nodes=9651444245 l=512 lp=57856 v0=256 other=0 bnb=372.856s lift=8.11035s PROVED
+1D p=127 orbs=2 raw=6 nodes=32092531476 l=512 lp=65024 v0=256 other=0 bnb=1419.59s lift=8.79459s PROVED
+1D p=131 orbs=2 raw=6 nodes=44599586910 l=512 lp=67072 v0=256 other=0 bnb=2108.09s lift=9.60267s PROVED
+1D p=137 orbs=2 raw=6 nodes=69600041785 l=512 lp=70144 v0=256 other=0 bnb=4445.01s lift=9.79728s PROVED
+1D p=139 orbs=2 raw=6 nodes=82017484257 l=512 lp=71168 v0=256 other=0 bnb=4951.88s lift=10.0849s PROVED
+1D p=149 orbs=1 raw=3 nodes=168852278280 l=512 lp=76288 v0=256 other=0 bnb=10654.6s lift=10.5375s PROVED

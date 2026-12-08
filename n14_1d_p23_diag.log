@@ -1,0 +1,2 @@
+1D p=23 orbs=3 raw=33 nodes=7848 l=1024 lp=23552 v0=0 other=12288 bnb=0.00093275s lift=13.4277s FAIL pats={(1,2,3):4096, (1,3,4):4096, (1,342,343):4096}
+1D_SUMMARY n=14 T=379449591/409000000 g_min=2 cs_thr_sq=450000000 wall=13.4288s status=HAS_FAIL

@@ -1,0 +1,46 @@
+=== n=12 BRUTE-FORCE CROSS-CHECKS ===
+xcheck n=12 T=19/25 p=13 R=513 bnb=2 (raw=7, nodes=178) bf=2 match=YES
+xcheck n=12 T=19/25 p=17 R=878 bnb=5 (raw=25, nodes=882) bf=5 match=YES
+xcheck n=12 T=108999859/141000000 p=13 R=522 bnb=1 (raw=1, nodes=155) bf=1 match=YES
+xcheck n=12 T=108999859/141000000 p=17 R=893 bnb=1 (raw=8, nodes=739) bf=1 match=YES
+
+=== n=12 2-PLANE (b2=19/25, g_min=2, max_k=6, primes=17..73) ===
+2P p=17 orbs=5 raw=25 nodes=882 max_k=6 bnb=0.0002024s lift=6.57658s PROVED [k=1:244/3 k=2:1056/12 k=3:384/48 k=4:832/192 k=5:1408/768 k=6:2816/3072]
+2P p=19 orbs=3 raw=21 nodes=1825 max_k=6 bnb=0.00034576s lift=0.892954s PROVED [k=1:126/3 k=2:184/12 k=3:112/48 k=4:160/192]
+2P p=23 orbs=11 raw=107 nodes=6345 max_k=4 bnb=0.00136846s lift=0.283301s PROVED [k=1:64/3 k=2:40/12 k=3:32/48]
+2P p=29 orbs=24 raw=241 nodes=30041 max_k=3 bnb=0.00708432s lift=0.170597s PROVED [k=1:18/3 k=2:8/12]
+2P p=31 orbs=47 raw=490 nodes=49386 max_k=3 bnb=0.0130186s lift=0.331355s PROVED [k=1:16/3 k=2:8/12]
+2P p=37 orbs=85 raw=910 nodes=182228 max_k=2 bnb=0.0499812s lift=0.0857926s PROVED [k=1:2/3]
+2P p=41 orbs=101 raw=1142 nodes=387585 max_k=2 bnb=0.115054s lift=0.0803204s PROVED [k=1:2/3]
+2P p=43 orbs=108 raw=1226 nodes=555286 max_k=2 bnb=0.170524s lift=0.0788721s PROVED [k=1:2/3]
+2P p=47 orbs=165 raw=1915 nodes=1107394 max_k=2 bnb=0.348267s lift=0.0807077s PROVED [k=1:2/3]
+2P p=53 orbs=195 raw=2272 nodes=2815178 max_k=1 bnb=1.68305s lift=0.0991669s PROVED [k=1:2/3]
+2P p=59 orbs=156 raw=1844 nodes=6519369 max_k=1 bnb=3.07684s lift=0.0564386s PROVED [k=1:2/3]
+2P p=61 orbs=134 raw=1553 nodes=8392931 max_k=2 bnb=3.44461s lift=0.0690567s PROVED [k=1:1/3]
+2P p=67 orbs=137 raw=1586 nodes=17526285 max_k=2 bnb=6.70468s lift=0.0595625s PROVED [k=1:2/3]
+2P p=71 orbs=94 raw=1120 nodes=27688990 max_k=1 bnb=10.7051s lift=0.0358946s PROVED [k=1:1/3]
+2P p=73 orbs=95 raw=1102 nodes=35018504 max_k=1 bnb=13.2345s lift=0.0345372s PROVED [k=1:1/3]
+2P_SUMMARY n=12 T=19/25 g_min=2 wall=13.2696s status=ALL_PROVED
+
+=== n=12 1D UNIQUENESS (T'=108999859/141000000, g_min=2, cs_thr_sq=43500000, primes=7..89\{19}) ===
+1D p=7 orbs=0 raw=0 nodes=8 l=1 lp=7 v0=0 other=0 bnb=9.5e-07s lift=7e-08s PROVED
+1D p=11 orbs=0 raw=0 nodes=62 l=1 lp=11 v0=0 other=0 bnb=1.123e-05s lift=9e-08s PROVED
+1D p=13 orbs=1 raw=1 nodes=155 l=512 lp=6656 v0=0 other=0 bnb=2.906e-05s lift=0.900248s PROVED
+1D p=17 orbs=1 raw=8 nodes=739 l=512 lp=8704 v0=4096 other=0 bnb=0.00016093s lift=2.60175s PROVED
+1D p=23 orbs=6 raw=59 nodes=5301 l=512 lp=11776 v0=1024 other=0 bnb=0.00141752s lift=0.997105s PROVED
+1D p=29 orbs=11 raw=108 nodes=25157 l=256 lp=7424 v0=256 other=0 bnb=0.00801806s lift=0.249043s PROVED
+1D p=31 orbs=13 raw=145 nodes=41089 l=256 lp=7936 v0=256 other=0 bnb=0.0110632s lift=0.23953s PROVED
+1D p=37 orbs=28 raw=274 nodes=146986 l=256 lp=9472 v0=128 other=0 bnb=0.0521198s lift=0.265365s PROVED
+1D p=41 orbs=33 raw=372 nodes=314811 l=256 lp=10496 v0=128 other=0 bnb=0.105184s lift=0.245592s PROVED
+1D p=43 orbs=30 raw=351 nodes=443984 l=256 lp=11008 v0=128 other=0 bnb=0.152742s lift=0.312556s PROVED
+1D p=47 orbs=45 raw=527 nodes=891689 l=256 lp=12032 v0=128 other=0 bnb=0.321364s lift=0.383699s PROVED
+1D p=53 orbs=42 raw=481 nodes=2209036 l=128 lp=6784 v0=64 other=0 bnb=0.939707s lift=0.130999s PROVED
+1D p=59 orbs=30 raw=356 nodes=5061495 l=128 lp=7552 v0=64 other=0 bnb=2.51964s lift=0.152633s PROVED
+1D p=61 orbs=16 raw=189 nodes=6572413 l=128 lp=7808 v0=64 other=0 bnb=3.18513s lift=0.147548s PROVED
+1D p=67 orbs=15 raw=171 nodes=13635348 l=128 lp=8576 v0=64 other=0 bnb=6.90404s lift=0.168353s PROVED
+1D p=71 orbs=13 raw=154 nodes=21653251 l=128 lp=9088 v0=64 other=0 bnb=10.9441s lift=0.148896s PROVED
+1D p=73 orbs=16 raw=160 nodes=26668913 l=128 lp=9344 v0=64 other=0 bnb=13.8159s lift=0.157592s PROVED
+1D p=79 orbs=8 raw=96 nodes=50163162 l=128 lp=10112 v0=64 other=0 bnb=24.5856s lift=0.169038s PROVED
+1D p=83 orbs=5 raw=59 nodes=74222792 l=128 lp=10624 v0=64 other=0 bnb=34.6381s lift=0.187253s PROVED
+1D p=89 orbs=4 raw=36 nodes=130155797 l=128 lp=11392 v0=64 other=0 bnb=63.4215s lift=0.208878s PROVED
+1D_SUMMARY n=12 T=108999859/141000000 g_min=2 cs_thr_sq=43500000 wall=63.6307s status=ALL_PROVED
