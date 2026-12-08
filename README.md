@@ -298,7 +298,7 @@ at dense $p \le 79$, but only $4\%$ at sparse $n/h \approx 0.20$, where
 
 ## Note on the LaTeX source (not in `MANIFEST.sha256`)
 
-The companion submission draft files (`vop_spheres_n8_n16.tex`, `appendix_bases.tex`, `appendix_primes.tex`, `appendix_manifest.tex`, `vop_spheres_n8_n16.pdf`) compile cleanly with standard `pdflatex` (three passes, zero warnings). Replace the placeholder Zenodo DOI `10.5281/zenodo.XXXXXXX` in `vop_spheres_n8_n16.tex` after reserving a record.
+The companion submission draft files (`vop_spheres_n8_n16.tex`, `appendix_bases.tex`, `appendix_primes.tex`, `appendix_manifest.tex`, `vop_spheres_n8_n16.pdf`) compile cleanly with standard `pdflatex` (three passes, zero warnings). 
 
 ## License and citation
 
